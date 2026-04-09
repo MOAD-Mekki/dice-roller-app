@@ -26,7 +26,7 @@ Each roll generates a random number between **1 and 6**, updating the UI dynamic
 
 ## 🌐 Live Demo
 
-👉 https://your-username.github.io/dice-roller/
+👉 https://moad-mekki.github.io/dice-roller-app/
 
 ---
 
