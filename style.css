@@ -1,0 +1,32 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: cornflowerblue;
+}
+#title{
+    font-size: 50px;
+    margin-bottom: 50px;
+    color: #333;
+}
+#result{
+    font-size: 20px;
+    margin-bottom: 35px;
+    color: #555;
+}
+button {
+    padding: 12px 24px;
+    margin-top: 10px;
+    font-size: 1em;
+    background-color: #a7e571;
+    color: rgb(245, 240, 240);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #45a049;
+}
